@@ -1,206 +1,197 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
+<meta charset="utf-8">
 <meta name="robots" content="noindex,nofollow">
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>유튜브 광고 공부 + 세팅 따라하기</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>유튜브 광고 세팅 따라하기 (구글 애즈 · 디맨드젠)</title>
 <style>
-  body{font-family:"Pretendard","Malgun Gothic",sans-serif;background:#f4f6fa;color:#1d2433;margin:0;line-height:1.75;font-size:17px}
-  .wrap{max-width:820px;margin:0 auto;padding:28px 18px 80px}
-  h1{font-size:28px;margin:0 0 6px}
-  .sub{color:#6b7385;margin-bottom:20px;font-size:15px}
-  nav{position:sticky;top:0;background:#f4f6fa;padding:8px 0;z-index:5;display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px}
-  nav a{background:#fff;border:1px solid #dfe3ec;border-radius:20px;padding:4px 12px;text-decoration:none;color:#1d2433;font-size:14px}
-  .part{font-size:14px;font-weight:700;color:#2f6bff;margin:34px 0 8px;letter-spacing:.5px}
-  .card{background:#fff;border-radius:16px;padding:22px 24px;margin-bottom:16px;box-shadow:0 2px 8px rgba(0,0,0,.05)}
-  .card h2{font-size:21px;margin:0 0 10px}
-  .num{display:inline-block;background:#2f6bff;color:#fff;border-radius:8px;padding:0 9px;margin-right:8px;font-size:16px}
-  .key{background:#eef3ff;border-left:4px solid #2f6bff;padding:12px 16px;border-radius:8px;margin:12px 0;font-weight:600}
-  .warn{background:#fff6e5;border-left:4px solid #ff9f1a;padding:12px 16px;border-radius:8px;margin:12px 0}
-  .q{background:#f0faf3;border-left:4px solid #1fa463;padding:12px 16px;border-radius:8px;margin:12px 0}
-  ol.step{padding-left:0;list-style:none;counter-reset:s;margin:8px 0}
-  ol.step li{counter-increment:s;position:relative;padding:10px 0 10px 44px;border-bottom:1px dashed #e3e6ee}
-  ol.step li:before{content:counter(s);position:absolute;left:0;top:10px;width:30px;height:30px;border-radius:50%;background:#1d2433;color:#fff;text-align:center;line-height:30px;font-size:15px}
-  .path{display:inline-block;background:#1d2433;color:#fff;border-radius:6px;padding:1px 8px;font-size:14px;margin:2px 0}
-  b.m{background:#fff2a8;padding:0 4px;border-radius:4px}
-  code{background:#f0f2f6;padding:2px 6px;border-radius:5px;font-size:14px;word-break:break-all}
-  .tag{display:inline-block;font-size:13px;background:#eef0f4;border-radius:6px;padding:1px 8px;margin-left:6px;color:#555}
-  table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0}
-  td,th{border:1px solid #e3e6ee;padding:7px 9px;text-align:left;vertical-align:top}
-  th{background:#f6f7fa}
-  /* 화면 그림 */
-  .screen{border:2px solid #c9cfdb;border-radius:12px;overflow:hidden;margin:14px 0;background:#fff;font-size:14px}
-  .screen .bar{background:#e9edf4;padding:6px 12px;color:#556;font-size:13px}
-  .screen .body{display:flex;min-height:150px}
-  .screen .side{width:150px;background:#f6f7fa;border-right:1px solid #e3e6ee;padding:10px}
-  .screen .side div{padding:4px 6px;border-radius:6px;color:#556}
-  .screen .main{flex:1;padding:12px 14px}
-  .hl{outline:3px solid #ff3b30;outline-offset:2px;border-radius:6px;background:#fff0ef !important;color:#c0201a !important;font-weight:700}
-  .btn{display:inline-block;border:1px solid #c9cfdb;border-radius:6px;padding:4px 10px;margin:3px 4px 3px 0;background:#fff}
-  .opt{border:1px solid #e3e6ee;border-radius:8px;padding:8px 10px;margin:6px 0}
-  .cap{font-size:13px;color:#8a91a1;padding:6px 12px;border-top:1px solid #eef0f4}
-  .foot{color:#8a91a1;font-size:14px;margin-top:30px}
+:root{--b:#2563eb;--g:#16a34a;--r:#dc2626;--y:#f59e0b;--bg:#f6f7f9;--t:#1f2937;--m:#6b7280}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--t);font-family:-apple-system,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;line-height:1.7}
+.wrap{max-width:860px;margin:0 auto;padding:28px 18px 80px}
+h1{font-size:26px;margin:0 0 6px}.sub{color:var(--m);font-size:14px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 26px}nav a{background:#fff;border:1px solid #e5e7eb;border-radius:999px;padding:5px 13px;font-size:13px;color:var(--t);text-decoration:none}
+.card{background:#fff;border-radius:14px;padding:22px 22px 14px;margin:0 0 18px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.card h2{font-size:19px;margin:0 0 4px;display:flex;align-items:center;gap:10px}
+.n{background:var(--b);color:#fff;border-radius:8px;min-width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;font-size:15px}
+.why{color:var(--m);font-size:14px;margin:0 0 12px}
+ol.steps{margin:0;padding:0;list-style:none;counter-reset:s}
+ol.steps>li{counter-increment:s;position:relative;padding:9px 0 9px 40px;border-top:1px dashed #eee}
+ol.steps>li:first-child{border-top:0}
+ol.steps>li:before{content:counter(s);position:absolute;left:0;top:9px;width:26px;height:26px;border-radius:50%;background:#e8efff;color:var(--b);font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center}
+.btn{display:inline-block;background:#eef2ff;border:1px solid #c7d2fe;border-radius:6px;padding:0 7px;font-weight:600;font-size:14px;white-space:nowrap}
+.pick{display:inline-block;background:#ecfdf5;border:1px solid #86efac;border-radius:6px;padding:0 7px;font-weight:700;font-size:14px}
+.off{display:inline-block;background:#fef2f2;border:1px solid #fca5a5;border-radius:6px;padding:0 7px;font-weight:700;font-size:14px}
+.tip{background:#f0f7ff;border-left:4px solid var(--b);padding:10px 14px;border-radius:8px;margin:10px 0;font-size:14.5px}
+.warn{background:#fff7ed;border-left:4px solid var(--y);padding:10px 14px;border-radius:8px;margin:10px 0;font-size:14.5px}
+.stop{background:#fef2f2;border-left:4px solid var(--r);padding:10px 14px;border-radius:8px;margin:10px 0;font-size:14.5px}
+code{background:#111827;color:#e5e7eb;border-radius:6px;padding:2px 7px;font-size:13px;word-break:break-all}
+pre{background:#111827;color:#e5e7eb;border-radius:8px;padding:12px 14px;font-size:13px;white-space:pre-wrap;word-break:break-all}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0}th,td{border:1px solid #e5e7eb;padding:7px 9px;text-align:left;vertical-align:top}th{background:#f9fafb}
+.chk{list-style:none;padding:0;margin:0}.chk li{padding:4px 0}.chk li:before{content:"☐ ";color:var(--b);font-weight:700}
+.src{font-size:12.5px;color:var(--m);margin-top:8px}.src a{color:var(--m)}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13.5px;margin:6px 0 12px}.flow span{background:#fff;border:1px solid #d1d5db;border-radius:6px;padding:3px 8px}.flow i{color:var(--m);font-style:normal}
 </style>
 </head>
-<body>
-<div class="wrap">
-<h1>유튜브 광고, 공부 + 세팅 따라하기</h1>
-<div class="sub">2026-12-08 · 구글 애즈 고객센터 기준 정리. 빨간 테두리 = 누를 곳.<br>※ 화면 그림은 구조를 보여주는 <b>그림</b>입니다(실제 캡처 아님). 메뉴 이름은 구글 개편에 따라 조금 다를 수 있습니다.</div>
+<body><div class="wrap">
+
+<h1>유튜브 광고 세팅 따라하기</h1>
+<div class="sub">구글 애즈 · 디맨드젠 캠페인 기준 · 2026-12-09 구글 애즈 공식 고객센터(한국어) 문서로 정리<br>
+<b>파란 칸</b> = 누를 버튼 · <b style="color:#16a34a">초록 칸</b> = 고를 것 · <b style="color:#dc2626">빨간 칸</b> = 끄거나 빼는 것. 구글이 화면을 자주 바꿔서 버튼 이름이 조금 다를 수 있습니다.</div>
 
 <nav>
-  <a href="#base">기초 6개</a><a href="#s0">준비</a><a href="#sa">A 구독</a><a href="#sb">B DB</a>
-  <a href="#set">공통 설정</a><a href="#asset">소재 규격</a><a href="#utm">UTM</a><a href="#after">켠 뒤</a><a href="#mis">실수 10</a><a href="#chk">대행사 질문</a>
+<a href="#s0">0 준비물</a><a href="#s1">1 계정·결제</a><a href="#s2">2 채널 연결</a><a href="#s3">3 전환(DB) 만들기</a><a href="#s4">4 DB 캠페인</a><a href="#s5">5 구독 캠페인</a><a href="#s6">6 UTM</a><a href="#s7">7 켠 뒤 할 일</a><a href="#s8">8 성과표</a>
 </nav>
 
-
-<div class="part" id="base">PART 1 · 기초 6개</div>
-
-<div class="card"><h2><span class="num">1</span>광고는 어디에 뜨나</h2>
-<p><b>유튜브 안</b>: 영상 시작 전(인스트림), 홈·검색 목록(인피드), 쇼츠<br><b>유튜브 밖</b>: 다른 사이트·앱(GDN, 동영상 파트너), 지메일, 구글 앱 피드(디스커버)</p>
-<div class="key">디멘드젠은 "채널 컨트롤"에서 유튜브만 골라서 낼 수 있다</div>
-<div class="q">"골라서 나가냐, GDN·파트너까지 나가냐" → 고를 수 있다. "유튜브 지면만" = 유튜브만 골라 둔 상태</div></div>
-
-<div class="card"><h2><span class="num">2</span>무엇을 목표로</h2>
-<p>· 조회수만 → <b>동영상 조회</b> 캠페인<br>· 구독자 → <b>디멘드젠 + YouTube 참여(구독)</b><br>· 상담 신청(DB) → <b>디멘드젠 + 리드(전환)</b></p></div>
-
-<div class="card"><h2><span class="num">3</span>누구에게</h2>
-<p>"장기렌트 검색한 사람"(<b>맞춤 세그먼트</b>), "우리 영상·사이트 본 사람"(<b>리마케팅</b>), 키즈·게임은 <b>제외</b>.</p></div>
-
-<div class="card"><h2><span class="num">4</span>허수가 채널을 망치나</h2>
-<p>유튜브 공식: 광고 때문에 자연 추천이 줄진 않음. 대신 <b>돈이 새고, DB 단가가 오르고, 숫자가 섞인다.</b></p></div>
-
-<div class="card"><h2><span class="num">5</span>무슨 숫자</h2>
-<p><b>DB 단가</b> = 광고비 ÷ DB <span class="tag">100만÷50 = 2만 원</span><br><b>계약률</b> = 계약 ÷ DB <span class="tag">5÷50 = 10%</span><br><b>구독 단가</b> = 광고비 ÷ 늘어난 구독자</p></div>
-
-<div class="card"><h2><span class="num">6</span>UTM = 링크 이름표</h2>
-<p>"어느 영상 보고 신청했는지" 구분하는 꼬리표. 없으면 영상별 DB 단가를 못 낸다.</p></div>
-
-<div class="part" id="s0">PART 2 · 세팅 따라하기</div>
-
-<div class="card"><h2>0. 준비 (한 번만)</h2>
-<ol class="step">
-<li><b>유튜브 채널 연결</b> <span class="path">도구 → 데이터 관리자 → 연결된 제품 → + 제품 연결 → YouTube → 채널 추가 → 채널 연결</span></li>
-<li><b>(DB용) 전환 액션 만들기</b> <span class="path">목표 → 요약 → 전환 액션 만들기 → 웹사이트 전환</span> → 신청 사이트 URL 스캔 → 데이터 소스 연결 → 완료 → 계속 → 카테고리 <b>"리드 양식 제출/연락처"</b> → 전환 액션 추가 → 데이터 소스 선택 → <b>코드로 수동 설정</b> (이름 "상담신청", 횟수 "한 번")</li>
-<li><b>(DB용) 구글 태그 설치</b>: 신청 사이트에 구글 태그를 넣고, 상담 <b>완료 화면</b>에서 전환이 잡히게. 사이트 제작사(아임웹 등)면 관리자 화면에 태그 ID만 넣는 방식이 많음</li>
-<li><b>(DB용) 태그 테스트</b> <span class="path">목표 → 요약 → 모든 전환 액션 보기 → 상태의 문제 해결 → Tag Assistant</span> → 직접 상담 신청해서 <b>완료 화면에서 전환 태그가 실행되는지</b> 확인 (실제 전환 전엔 "최근 전환 없음"으로 보일 수 있음 — 정상)</li>
-</ol>
-<div class="screen"><div class="bar">Google Ads · 도구</div><div class="body">
-<div class="side"><div>캠페인</div><div>목표</div><div class="hl">도구</div><div>결제</div><div>관리자</div></div>
-<div class="main"><b>데이터 관리자 › 연결된 제품</b><br><span class="btn hl">+ 제품 연결</span><br><br><span class="btn">Google Analytics(GA4)</span><span class="btn hl">YouTube</span><span class="btn">Google 태그</span><br><br>YouTube: <span class="btn">채널 추가</span> → <span class="btn">채널 연결</span></div></div>
-<div class="cap">그림: 왼쪽 "도구" → 데이터 관리자에서 YouTube 연결</div></div>
+<div class="card"><h2>전체 순서 한눈에</h2>
+<div class="flow"><span>준비물</span><i>→</i><span>계정·결제</span><i>→</i><span>유튜브 채널 연결</span><i>→</i><span>전환(상담 완료) 만들기</span><i>→</i><span>캠페인 만들기</span><i>→</i><span>광고 그룹(누구에게·어디에)</span><i>→</i><span>광고(영상·문구·링크)</span><i>→</i><span>게시</span><i>→</i><span>학습 기간 동안 크게 안 건드리기</span></div>
+<div class="tip"><b>DB(상담 신청)를 받는 광고</b>와 <b>구독을 늘리는 광고</b>는 캠페인을 따로 만듭니다. 목표가 다르면 구글이 찾는 사람도 다릅니다. 4번이 DB, 5번이 구독입니다.</div>
 </div>
 
-<div class="card" id="sa"><h2>A. 구독자 늘리기 <span class="tag">채널 성장</span></h2>
-<ol class="step">
-<li><span class="path">캠페인 → + 새 캠페인</span></li>
-<li>목표 화면에서 <b class="m">"목표 안내 없이 캠페인 만들기"</b> → 유형 <b class="m">디멘드젠</b> → 계속 → 캠페인 목표 <b class="m">YouTube 참여</b></li>
-<li>(따로) <span class="path">목표 → 전환 → 요약 → 참여 목표 수정</span>에서 <b>YouTube 구독 = 기본</b>, <b>후속 조회 = 보조</b>로 설정 → 구독만 입찰에 쓰고 후속 조회는 보기만</li>
-<li>입찰: <b>전환수 최대화</b> (처음엔 타겟 CPA 비워두기)</li>
-<li>예산: 평균 일일예산 = 월 예산 ÷ <b>30.4</b> (구글 월 한도 기준. 200만 원이면 하루 <b>65,789원</b>). 위치 <b>대한민국</b>, 언어 <b>한국어</b></li>
-<li>광고그룹 → <b>채널 컨트롤</b>: 이 목표는 원래 유튜브에만 나감 (따로 끌 것 없음)</li>
-<li>잠재고객: 맞춤 세그먼트(아래 공통 설정) + 우리 채널 시청자</li>
-<li>광고: 우리 영상 2~3편(가로 + 세로 쇼츠), 제목·설명 입력 → 게시</li>
-<li>2주 뒤 <b>구독 1명당 비용</b> 낮은 영상에 예산 몰기</li>
-</ol>
-<div class="screen"><div class="bar">새 캠페인 · 캠페인 유형 선택</div><div class="body"><div class="main">
-<span class="btn">검색</span><span class="btn">실적 최대화</span><span class="btn">디스플레이</span><span class="btn">동영상</span><span class="btn hl">디멘드젠</span><span class="btn">쇼핑</span>
-<div class="opt">캠페인 목표 ▸ <span class="btn">리드</span><span class="btn hl">YouTube 참여</span></div></div></div>
-<div class="cap">그림: 유형 "디멘드젠" → 목표 "YouTube 참여(구독)"</div></div>
-<div class="warn">채널을 먼저 연결해야 "YouTube 구독" 목표가 보인다. 이 목표는 동영상 파트너·로그아웃 사용자에게는 안 나간다(구글 고객센터)</div>
+<div class="card" id="s0"><h2><span class="n">0</span>시작 전에 준비할 것</h2>
+<ul class="chk">
+<li>구글 애즈 계정 + 그 계정의 <b>관리자 권한</b></li>
+<li>결제 카드(법인카드 등)</li>
+<li>광고에 쓸 영상: <b>유튜브에 먼저 올려 둔 영상</b>(일부공개도 가능). 가로 16:9 1920×1080, 세로 9:16 1080×1920(쇼츠용) 둘 다 있으면 좋음. 최소 5초, 10초 미만은 인스트림(영상 앞 광고)에 안 나감</li>
+<li>로고 이미지 1:1(권장 1200×1200, 최소 144×144, jpg·png, 150KB 이하)</li>
+<li>DB 광고라면: <b>상담 신청 페이지 주소</b>와 신청 후 뜨는 <b>신청 완료 페이지 주소</b>(예: …/thanks). 완료 페이지가 따로 있어야 3번이 쉬워집니다</li>
+<li>광고 문구: 광고 제목, 긴 광고 제목, 설명, 비즈니스 이름 (글자 수 제한은 입력 칸에 표시됨)</li>
+</ul>
+<div class="src">근거: <a href="https://support.google.com/google-ads/answer/13704860?hl=ko">디맨드젠 애셋 사양</a></div>
 </div>
 
-<div class="card" id="sb"><h2>B. 상담 신청(DB) 받기 <span class="tag">다타랩</span></h2>
-<ol class="step">
-<li><span class="path">+ 새 캠페인 → 목표 "리드" → 유형 디멘드젠</span></li>
-<li>전환 목표: 준비 단계에서 만든 <b>"상담신청"</b>만 남기기</li>
-<li>입찰: <b>전환수 최대화</b>로 시작 → 전환이 꾸준히 쌓이면 <b>타겟 CPA</b>(DB 1건 목표 단가) 켜기</li>
-<li>광고그룹 → <b class="m">채널 컨트롤 → 직접 선택 → YouTube만</b> 체크 (Discover·Gmail·디스플레이·지도 해제)</li>
-<li>잠재고객: 맞춤 세그먼트("장기렌트", "자동차 리스", "신차 견적", 경쟁사명) + 사이트 방문자 리마케팅</li>
-<li>광고: 영상 + 최종 URL(신청 페이지) + <b>최종 URL 접미사(UTM)</b> → 게시</li>
-<li>매주 영상별 [광고비·DB·DB 단가·계약·계약률] 표</li>
+<div class="card" id="s1"><h2><span class="n">1</span>계정 만들기 · 결제 등록</h2>
+<p class="why">계정이 이미 있으면 건너뜁니다.</p>
+<ol class="steps">
+<li>ads.google.com 접속 → 회사 구글 아이디로 로그인 → 계정 만들기</li>
+<li>비즈니스 정보 입력 → <b>계정 연결</b> 단계에서 <span class="pick">캠페인 없이 계정 만들기</span>를 고르면 추천 캠페인 없이 빈 계정으로 시작합니다(캠페인은 4번에서 직접)</li>
+<li>결제 정보: <b>청구서 수신 국가</b> 대한민국 → <b>시간대</b> 서울 확인(보고서·결제 기준이 됨) → 결제 프로필(계정 유형 기본값 「조직」) → 카드 입력 → <span class="btn">제출</span></li>
 </ol>
-<div class="screen"><div class="bar">광고그룹 · 채널 컨트롤</div><div class="body"><div class="main">
-<div class="opt">○ 모든 Google 채널(권장)</div>
-<div class="opt hl">● 직접 선택</div>
-<div class="opt">☑ YouTube (인스트림·인피드·쇼츠) &nbsp; ☐ Discover &nbsp; ☐ Gmail &nbsp; ☐ 디스플레이 &nbsp; ☐ 지도</div></div></div>
-<div class="cap">그림: "직접 선택" → YouTube만 체크</div></div>
-<div class="warn">구글은 "모든 채널"을 권장(전환이 더 많이 나온다고 함). 유튜브만 고르면 허수는 줄지만 DB 수가 줄 수 있음 → 대행사와 둘 다 비교해 보기</div>
+<div class="src">근거: <a href="https://support.google.com/google-ads/answer/6366720?hl=ko">Google Ads 계정 만들기</a></div>
 </div>
 
-<div class="card" id="set"><h2>공통 설정 상세</h2>
-<table>
-<tr><th>항목</th><th>어떻게</th></tr>
-<tr><td>입찰</td><td>처음 <b>전환수 최대화</b> → 전환 꾸준히 쌓이면 <b>타겟 CPA</b>. 타겟 CPA를 너무 낮게 잡으면 광고가 거의 안 나감</td></tr>
-<tr><td>예산</td><td>구글 권장: 전환수 최대화는 하루 약 $100(약 14만 원) 이상, 타겟 CPA는 하루 예산 ≥ 목표 CPA×10. <b>월 200만 원(하루 약 6.6만 원)은 권장보다 낮음</b> → 캠페인 1개에 몰아서 쓰기</td></tr>
-<tr><td>학습 기간</td><td>"학습 중" 표시. 전환 약 <b>50건 또는 전환 주기 3번</b>까지 걸릴 수 있음(구글은 2주 안에 그만큼 모이게 예산 잡으라고 권장). <b>"학습 중"이 끝날 때까지 설정 바꾸지 않기</b></td></tr>
-<tr><td>예산 올리기</td><td>한 번에 크게(2배) 올리지 말고 조금씩 (실무 관례 20% 안팎)</td></tr>
-<tr><td>위치·언어</td><td>대한민국 / 한국어</td></tr>
-<tr><td>기기</td><td>DB용이면 성과 보고 TV 화면 제외 검토</td></tr>
-<tr><td>콘텐츠 제외</td><td><span class="path">도구 → 콘텐츠 적합성</span> (계정 전체에 적용) → 고급 설정에서 민감 콘텐츠·주제 제외, 아동용·게임 등 제외</td></tr>
-<tr><td>맞춤 세그먼트 만들기</td><td><span class="path">도구 → 공유 라이브러리 → 잠재고객 관리자 → 맞춤 세그먼트 +</span> → "이런 검색어를 검색한 사람" → 키워드 10~20개</td></tr>
-<tr><td>리마케팅 목록</td><td><span class="path">잠재고객 관리자 → 내 데이터 → + YouTube 사용자 / 웹사이트 방문자</span> (유튜브 게재는 최근 30일 활성 사용자 100명 이상이면 사용 가능)</td></tr>
-</table></div>
-
-<div class="card" id="asset"><h2>광고 소재 규격 (디멘드젠, 구글 고객센터)</h2>
-<table>
-<tr><th>종류</th><th>규격</th></tr>
-<tr><td>영상</td><td>가로 16:9 · 세로 9:16(또는 4:5) · 정사각 1:1. <b>10~60초 권장</b>, 3개 권장. 10초 미만은 인스트림에 안 나감</td></tr>
-<tr><td>이미지</td><td>정사각 1200×1200 · 가로 1200×628 · 세로 4:5 960×1200 (쇼츠용 9:16 1080×1920). 5MB 이하</td></tr>
-<tr><td>제목</td><td>짧은 제목 최대 40자(1~5개) · <b>동영상용 긴 제목 최대 90자</b> 별도. (디스플레이에도 내보낼 땐 제목 하나는 30자 이하)</td></tr>
-<tr><td>설명</td><td>최대 90자</td></tr>
-<tr><td>업체명</td><td>최대 25자 (필수) · 로고 150KB 이하</td></tr>
-<tr><td>클릭 유도</td><td>"신청하기", "자세히 알아보기" 등 목록에서 선택</td></tr>
-</table>
-<div class="warn">쇼츠 트래픽이 크니 세로 영상은 따로 준비 (가로 영상 재탕 X)</div></div>
-
-<div class="card" id="utm"><h2>UTM 넣는 법</h2>
-<ol class="step">
-<li>광고 만들기 화면 아래 <span class="path">광고 URL 옵션</span> 열기</li>
-<li><b class="m">최종 URL 접미사</b> 칸에 (앞에 ? 없이) 입력:<br><code>utm_source=youtube&amp;utm_medium=demandgen&amp;utm_campaign={campaignid}&amp;utm_content=영상이름</code></li>
-<li>{campaignid}는 구글이 캠페인 번호로 자동 바꿔 줌. utm_content는 영상마다 다르게 (예: jian_cash, sera_grandeur)</li>
-<li><span class="path">광고 URL 옵션 → 테스트</span>를 눌러 최종 주소 뒤에 utm이 붙는지 확인</li>
+<div class="card" id="s2"><h2><span class="n">2</span>유튜브 채널을 광고 계정에 연결</h2>
+<p class="why">연결해야 광고로 생긴 구독·후속 조회를 셀 수 있습니다. <b>구독 캠페인(5번)은 연결이 필수</b>입니다.</p>
+<ol class="steps">
+<li>구글 애즈 오른쪽 위에서 <b>고객 ID</b>(123-456-7890 형태) 복사</li>
+<li>studio.youtube.com (채널 관리자 계정으로) → 왼쪽 아래 <span class="btn">설정</span> → <span class="btn">채널</span> → <span class="btn">고급 설정</span> 탭</li>
+<li><span class="btn">계정 연결</span> → 링크 이름(아무거나) + 고객 ID 붙여넣기 → 권한 선택 → <span class="btn">완료</span> → <span class="btn">저장</span></li>
+<li>구글 애즈 계정 소유자가 연결 요청을 <b>승인</b>하면 끝</li>
 </ol>
-<div class="screen"><div class="bar">광고 · 광고 URL 옵션</div><div class="body"><div class="main">
-최종 URL: <span class="btn">https://jiahn.datalab-tv.com/</span><br>
-추적 템플릿: <span class="btn">(비워 둠)</span><br>
-<span class="hl" style="padding:2px 6px">최종 URL 접미사: utm_source=youtube&amp;utm_medium=demandgen&amp;…</span></div></div>
-<div class="cap">그림: 최종 URL 접미사 칸에 UTM</div></div></div>
-
-<div class="card" id="after"><h2>광고 켠 뒤 보는 법</h2>
-<ol class="step">
-<li><span class="path">캠페인 화면 → 열 → 열 수정</span> → 조회수, 조회율, 전환, 전환당 비용, 전환율 추가</li>
-<li><span class="path">세그먼트 → 네트워크 / 기기</span> → 어디서 DB가 나오는지 확인</li>
-<li>"학습 중"이 끝날 때까지 참기 → 그 뒤 DB 단가가 목표보다 계속 높으면 영상·타겟 교체</li>
-<li>"예산 제한됨"이 뜨고 성과가 좋으면 예산 조금씩 올리기</li>
-<li>스튜디오에서 유료/자연 나눠서 시청 시간 보기</li>
-</ol></div>
-
-<div class="card" id="mis"><h2>초보 실수 10가지</h2>
-<ol class="step">
-<li>전환 태그를 실제로 테스트 안 함 → DB가 0으로 찍힘</li>
-<li>학습 중에 설정을 계속 바꿈</li>
-<li>예산을 한 번에 2배 올림</li>
-<li>타겟을 너무 좁게 겹침(관심사+키워드+나이 다 걸기) → 광고가 안 나감</li>
-<li>타겟 CPA를 너무 낮게 → 노출 안 됨</li>
-<li>세로 영상 없이 가로만</li>
-<li>광고 내용과 신청 페이지가 안 맞음</li>
-<li>UTM 없이 돌려서 영상별 성과 모름</li>
-<li>구독 캠페인에서 DB를 기대함(목표가 다름)</li>
-<li>채널 연결 안 하고 구독 목표 찾음</li>
-</ol></div>
-
-<div class="card" id="chk"><h2>대행사에 물어볼 6가지</h2>
-<ol class="step">
-<li>채널 컨트롤 유튜브만? "모든 채널"과 DB 단가 비교해 봤나?</li>
-<li>영상별 UTM(utm_content) 다 붙었나?</li>
-<li>전환 태그는 상담 <b>완료</b> 화면에서 잡히나? 테스트했나?</li>
-<li>입찰 전략은 뭐고, 학습 중인가?</li>
-<li>맞춤 세그먼트 키워드 목록 공유 가능한가?</li>
-<li>영상별 DB 단가·계약률 표를 매주 줄 수 있나?</li>
-</ol></div>
-
-<div class="foot">근거: Google Ads 고객센터 — 디멘드젠 YouTube 참여 목표(12301500), 채널 컨트롤(15973205), 학습 기간(15642526), 실적 가이드(16797388), 소재 규격(17091672), 동영상 파트너(7166933) / YouTube 고객센터 프로모션 성과(16869935).</div>
+<div class="tip">구글 애즈에서 시작해도 됩니다: <span class="btn">도구</span> → <span class="btn">데이터 관리 도구</span> → <span class="btn">제품 연결</span> → YouTube <span class="btn">채널 추가</span>(이미 연결된 채널이 있으면 <span class="btn">+</span>) → <span class="btn">채널 연결</span> → 채널 검색 또는 주소 입력 → <span class="btn">다음</span><br>· <b>우리 채널(내가 관리자)</b>: 링크 이름 + 공유할 데이터 선택 → <span class="btn">다음</span> → <span class="btn">연결</span><br>· <b>남의 채널</b>: 채널 소유자 이메일 입력 → <span class="btn">연결</span> → 상대가 승인해야 연결됨<br>캠페인에서 채널이 안 보이면 먼저 YouTube 연결 화면에서 「연결됨」인지 「요청 대기」인지 확인하고, 연결됨인데도 안 보이면 최대 24시간 기다립니다.</div>
+<div class="src">근거: <a href="https://support.google.com/google-ads/answer/3063482?hl=ko">YouTube 채널을 Google Ads 계정에 연결</a></div>
 </div>
-</body>
-</html>
+
+<div class="card" id="s3"><h2><span class="n">3</span>전환 만들기 = "DB 1건"을 구글이 세게 하기</h2>
+<p class="why">이게 없으면 구글은 누가 상담 신청했는지 몰라서 DB 잘 나오는 사람을 찾아 주지 못합니다. <b>DB 광고는 이 단계가 제일 중요합니다.</b></p>
+<ol class="steps">
+<li>왼쪽 메뉴 <span class="btn">목표</span> → <span class="btn">요약</span> → <span class="btn">+ 전환 액션 만들기</span></li>
+<li>'웹사이트에서 발생한 전환' → <span class="btn">데이터 소스 수정</span> → 우리 사이트 도메인 입력 → <span class="btn">스캔</span></li>
+<li>스캔 결과에 구글 태그가 없으면 안내대로 태그 설치(홈페이지 관리자에게 코드 전달, 또는 태그 관리자 사용). 이미 있으면 <span class="btn">완료</span></li>
+<li>카테고리: 상담 신청에 가장 가까운 리드 계열 카테고리 선택(목록에 없으면 <span class="btn">모두 보기</span>)</li>
+<li>데이터 소스: 추천이 뜨면 <span class="btn">추천 수락</span>, 없으면 <span class="btn">+ 전환 만들기</span> → <span class="pick">Google 태그</span></li>
+<li><span class="pick">코드 없이 자동으로 설정</span>(URL 방식) 선택 → 이벤트 유형 <span class="pick">페이지 방문</span></li>
+<li>URL 검색 유형 <span class="pick">URL이 다음을 포함</span> → 신청 완료 페이지 주소의 고유한 부분 입력(예: <code>thanks</code>)</li>
+<li>전환 설정에서 이름을 <code>상담신청완료</code>처럼 알아보기 쉽게 → <span class="btn">완료</span></li>
+<li><b>확인(광고 켜기 전):</b> 구글 <b>Tag Assistant</b>(태그 어시스턴트)를 켠 채로 우리 사이트에서 테스트 신청을 넣어, <b>신청 완료 페이지에서만</b> 전환 태그가 실행되는지 봅니다. 목표 → 요약 표의 <b>상태</b> 열도 확인<br><small style="color:#6b7280">직접 넣은 테스트 신청은 광고를 거치지 않았으므로 구글 애즈 「전환수」에는 안 잡힐 수 있습니다. 광고 전환은 켠 뒤 광고를 보고 들어온 사람의 신청부터 잡힙니다.</small></li>
+</ol>
+<div class="warn">신청 완료 페이지가 따로 없고 같은 페이지에서 "신청되었습니다"만 뜨는 구조면 URL 방식이 안 됩니다. 이때는 「양식 제출」 이벤트나 태그 관리자 방식으로 만들어야 하니 홈페이지 담당자와 같이 합니다.</div>
+<div class="src">근거: <a href="https://support.google.com/google-ads/answer/16560108?hl=ko">웹 전환 설정하기</a> · <a href="https://support.google.com/google-ads/answer/10989978?hl=ko">Tag Assistant 테스트</a> · <a href="https://support.google.com/google-ads/answer/10995103?hl=ko">전환 목표</a> · <a href="https://support.google.com/google-ads/answer/1722054?hl=ko">전환 추적 정보</a></div>
+</div>
+
+<div class="card" id="s4"><h2><span class="n">4</span>DB(상담 신청) 받는 캠페인 만들기</h2>
+<p class="why">캠페인 → 광고 그룹 → 광고, 세 칸을 차례로 채웁니다.</p>
+
+<h3>4-1. 캠페인 설정</h3>
+<ol class="steps">
+<li>왼쪽 위 <span class="btn">+ 만들기</span> → <span class="btn">캠페인</span></li>
+<li>목표: <span class="pick">리드</span> → 전환 목표 목록에서 <code>상담신청완료</code>가 들어 있는 목표만 남기고 나머지 목표는 삭제. 같은 목표 안에 다른 전환 액션(전화 클릭 등)이 같이 묶여 있으면, 게시 전에 <span class="btn">목표</span> → <span class="btn">요약</span>에서 <code>상담신청완료</code>만 「기본(입찰에 사용)」이고 나머지는 「보조」인지 확인</li>
+<li>캠페인 유형: <span class="pick">디맨드젠</span> → <span class="btn">계속</span></li>
+<li>캠페인 이름: 알아보기 쉽게. 예) <code>DB_디맨드젠_2612</code></li>
+<li>입찰 전략: <span class="pick">전환수 최대화</span> (처음엔 타겟 CPA 칸 비워 두기). 전환이 쌓이면 나중에 「타겟 CPA」로 바꿈</li>
+<li>예산: <span class="pick">일일 예산</span> 금액 입력. <b>평균 하루 5달러 상당 미만이면 게시 자체가 안 됨</b>(플랫폼 하한). 화면 오른쪽 낮음/보통/높음 추천 중 「낮음」이 구글의 최소 권장. 나중에 타겟 CPA를 쓰면 일일 예산을 <b>목표 DB 단가의 10배 이상</b>으로 잡으라는 것이 구글 권장</li>
+<li>일정: 시작일만 넣고 종료일은 비워도 됨</li>
+<li>기기: 기본(모든 기기) 그대로 또는 필요한 기기만</li>
+<li>맨 아래 <b>위치 및 언어</b>: <span class="pick">캠페인 수준 위치 및 언어 타겟팅 사용</span> 스위치 켜기 → 위치 <b>대한민국</b>, 언어 <b>한국어</b> (기본값이 '모든 위치·모든 언어'라 꼭 바꾸기. 게시 후 대한민국·한국어 값은 고칠 수 있지만, 캠페인 수준으로 켠 스위치를 광고 그룹 수준으로 되돌릴 수는 없음)</li>
+</ol>
+<div class="stop"><b>위치를 안 바꾸면</b> 해외에도 광고가 나가 돈이 샙니다. 게시 전에 꼭 「대한민국」인지 확인.</div>
+
+<h3>4-2. 광고 그룹 = 누구에게, 어디에</h3>
+<ol class="steps">
+<li><b>채널</b> 패널 → <span class="pick">직접 선택</span> → <b>YouTube</b>만 체크(하위: 인스트림, 인피드, Shorts). <span class="off">디스커버</span> <span class="off">Gmail</span> <span class="off">지도</span> <span class="off">Google 디스플레이 네트워크</span> 체크 해제<br><small style="color:#6b7280">「유튜브만」 버튼은 따로 없습니다. '직접 선택'에서 유튜브 항목만 남기는 것이 그 방법입니다. '모든 Google 채널'을 고르면 지메일·디스커버 등에도 나갑니다.</small></li>
+<li><b>잠재고객</b> → 새로 만들기 → <b>맞춤 세그먼트</b>: 우리 고객이 구글에 검색할 말을 넣음. 예) 장기렌트, 신차 장기렌트 견적, 무보증 장기렌트, 법인 장기렌트, 리스 렌트 비교</li>
+<li>인구통계: 필요하면 나이 범위 선택(예: 30~59세)</li>
+<li><b>타겟팅 최적화</b>: 구글 권장은 켜 두기. 켜면 구글이 비슷한 사람에게도 넓혀서 보여 줌. 처음 2주는 켜 두고, DB 질이 나쁘면 끄고 비교</li>
+</ol>
+
+<h3>4-3. 광고 = 영상·문구·링크</h3>
+<ol class="steps">
+<li><span class="btn">새 광고</span> → 광고 이름 입력 → 광고 소재 유형 <span class="pick">동영상 광고</span></li>
+<li><span class="btn">+ 동영상</span> → 유튜브에 올려 둔 광고 영상 검색 또는 주소 붙여넣기. <b>영상별 DB를 따로 보려면 광고 하나에 영상 하나</b>(같은 내용의 가로·세로판은 한 광고에 함께 넣어도 됨 — 이 경우 성과는 「광고」 단위로 묶여 나옴)</li>
+<li><b>최종 URL</b>: 상담 신청 페이지 주소</li>
+<li>광고 제목 · 긴 광고 제목 · 설명 · 비즈니스 이름 · 로고 · <b>클릭 유도 문구</b> 입력. 한 광고에는 한 가지 이야기만(여러 차종·혜택 섞지 않기)</li>
+<li><span class="btn">광고 URL 옵션</span> 펼치기 → <b>최종 URL 접미사</b>에 UTM 입력(6번 참고)</li>
+<li>내용이 다른 영상이 여러 개면 영상마다 광고를 따로 만들고 UTM의 <code>utm_content</code>만 바꿈 → 광고(영상)별 DB를 따로 셀 수 있음</li>
+<li>오른쪽 <b>광고 효력</b> 점수 확인 → <span class="btn">캠페인 게시</span></li>
+</ol>
+<div class="src">근거: <a href="https://support.google.com/google-ads/answer/13695389?hl=ko">디맨드젠 캠페인 정보·만들기</a> · <a href="https://support.google.com/google-ads/answer/13695777?hl=ko">디맨드젠 캠페인 설정</a> · <a href="https://support.google.com/google-ads/answer/15973205?hl=ko">디맨드젠 채널 컨트롤</a></div>
+</div>
+
+<div class="card" id="s5"><h2><span class="n">5</span>구독 늘리는 캠페인 만들기</h2>
+<p class="why">2번 채널 연결이 먼저 되어 있어야 합니다.</p>
+<ol class="steps">
+<li><span class="btn">+ 만들기</span> → <span class="btn">캠페인</span> → 목표 <span class="pick">안내 없이 캠페인 만들기</span>(화면에 따라 「목표 설정 없이 캠페인 만들기」)</li>
+<li>캠페인 유형 <span class="pick">디맨드젠</span> → <span class="btn">계속</span> → 캠페인 목표 <span class="pick">YouTube 참여</span></li>
+<li><b>게시 전:</b> <span class="btn">목표</span> → <span class="btn">전환</span> → <span class="btn">요약</span> → 「참여」 칸 <span class="btn">목표 수정</span>에서 <b>채널 구독은 입찰에 사용</b>, <b>후속 조회는 보조(측정만)</b>로 둡니다. 그래야 아래 금액이 「구독 1명당」 단가가 됩니다</li>
+<li>입찰: <span class="pick">전환수 최대화</span>로 첫 <b>14일</b> → 구독이 충분히 쌓이면(예: 50회) 「타겟 CPA」로 바꾸고 구독 1명당 쓸 금액 입력</li>
+<li>예산·위치(대한민국)·언어(한국어)는 4-1과 같게</li>
+<li>광고의 최종 URL: <b>우리 유튜브 채널 주소</b>(또는 재생목록 주소). 이 목표에선 클릭 버튼이 「구독」 버튼으로 바뀝니다</li>
+</ol>
+<div class="tip">이 목표는 채널 설정을 넓게 둬도 <b>유튜브 안에만</b> 나갑니다.</div>
+<div class="src">근거: <a href="https://support.google.com/google-ads/answer/12301500?hl=ko">디맨드젠 YouTube 참여 목표</a></div>
+</div>
+
+<div class="card" id="s6"><h2><span class="n">6</span>UTM = 영상마다 이름표 달기</h2>
+<p class="why">DB가 어느 영상에서 왔는지 알려면 영상(광고)마다 이름표가 달라야 합니다.</p>
+<p>광고 수정 → <span class="btn">광고 URL 옵션</span> → <b>최종 URL 접미사</b> 칸에 아래처럼 넣습니다. <b>물음표(?)는 쓰지 않습니다</b>(구글이 붙여 줌).</p>
+<pre>utm_source=youtube&amp;utm_medium=demandgen&amp;utm_campaign=db_2612&amp;utm_content=video01</pre>
+<table><tr><th>칸</th><th>뜻</th><th>예</th></tr>
+<tr><td>utm_source</td><td>어디서</td><td>youtube</td></tr>
+<tr><td>utm_medium</td><td>광고 종류</td><td>demandgen</td></tr>
+<tr><td>utm_campaign</td><td>캠페인</td><td>db_2612</td></tr>
+<tr><td>utm_content</td><td><b>어느 영상</b> (영상마다 다르게)</td><td>video01, video02 …</td></tr></table>
+<div class="tip">상담 신청서 DB에 이 utm_content 값이 같이 저장되는지 홈페이지 담당자에게 꼭 확인하세요. 저장이 안 되면 영상별 계약 전환율을 못 냅니다.<br>캠페인 전체에 한 번에 넣으려면: 캠페인 → 설정 탭 → 「추적 템플릿」 열 연필 아이콘 → 최종 URL 접미사.</div>
+<div class="src">근거: <a href="https://support.google.com/google-ads/answer/9054021?hl=ko">최종 URL 접미사</a></div>
+</div>
+
+<div class="card" id="s7"><h2><span class="n">7</span>켠 뒤에 할 일</h2>
+<ol class="steps">
+<li><b>학습 기간:</b> 새 캠페인이나 입찰·예산·소재를 크게 바꾸면 「학습」 상태가 잠깐(최대 7일 정도) 표시될 수 있습니다. 입찰이 제대로 맞춰지려면 전환 약 50회(또는 전환 주기 3번)가 필요할 수 있고, 구글은 <b>그 정도 전환이 2주 안에 쌓이도록 예산을 잡으라</b>고 권합니다. 날짜가 아니라 <b>전환이 얼마나 쌓였는지</b>를 보고, 그 전엔 설정을 크게 바꾸지 않기</li>
+<li><b>DB가 안 잡히면</b> 먼저 3번 전환 상태와 Tag Assistant 테스트부터 다시 확인</li>
+<li><b>이상한 채널·영상에 나가면 빼기:</b> 디맨드젠은 캠페인 안에서 게재위치를 빼는 기능이 보통 없으므로 계정 단위로 뺍니다. <span class="btn">도구</span> → <span class="btn">콘텐츠 적합성</span> → <span class="btn">고급 설정</span> → <span class="btn">제외된 게재위치</span> → 채널·영상 주소 입력 → <span class="btn">저장</span> (<b>계정의 모든 캠페인에 적용</b>됨)</li>
+<li><b>계정 전체 안전장치:</b> 같은 <span class="btn">콘텐츠 적합성</span> 화면에서 인벤토리 유형(최대·일반·제한) 선택, 민감한 콘텐츠 제외</li>
+<li><b>예산 올리기:</b> DB 단가가 괜찮고 예산 때문에 노출이 막힐 때 조금씩(한 번에 크게 올리면 다시 학습)</li>
+</ol>
+<div class="src">근거: <a href="https://support.google.com/google-ads/answer/15642526?hl=ko">학습 기간</a> · <a href="https://support.google.com/google-ads/answer/14509385?hl=ko">디맨드젠 FAQ</a> · <a href="https://support.google.com/google-ads/answer/7331110?hl=ko">계정 수준 게재위치 제외</a> · <a href="https://support.google.com/google-ads/answer/12764663?hl=ko">콘텐츠 적합성</a></div>
+</div>
+
+<div class="card" id="s8"><h2><span class="n">8</span>매주 볼 성과표 (영상별)</h2>
+<table><tr><th>광고(utm_content)</th><th>광고비</th><th>구글 애즈 전환수</th><th>실제 DB 수<br><small>우리 신청 기록</small></th><th>DB 단가<br><small>광고비÷실제 DB</small></th><th>계약 수</th><th>계약 전환율<br><small>계약÷실제 DB</small></th><th>계약당 비용<br><small>광고비÷계약</small></th></tr>
+<tr><td>video01</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td>video02</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr></table>
+<p style="font-size:14px">광고비·전환수는 구글 애즈, 실제 DB 수와 계약 수는 우리 상담 신청 기록(utm_content로 광고 구분)에서 가져옵니다. 두 DB 숫자는 집계 방식이 달라 조금 다를 수 있으니 따로 적습니다.</p>
+<div class="warn"><b>끄는 기준 예:</b> 전환이 충분히 쌓였는데도 DB 단가가 목표의 2배 이상이고 계약도 없는 영상은 끄고, 잘 되는 영상에 예산을 옮깁니다. (기준 숫자는 회사가 정함)</div>
+</div>
+
+<div class="card"><h2>대행사에 맡겼다면 이것만 확인</h2>
+<ol class="steps">
+<li>채널 설정이 「직접 선택 → YouTube만」인가? (디스커버·지메일·디스플레이 꺼졌나)</li>
+<li>위치가 대한민국, 언어가 한국어인가?</li>
+<li>전환이 「상담 신청 완료」 하나로 잡혀 있고 상태가 정상인가?</li>
+<li>영상마다 utm_content가 다르게 붙어 있나? 신청서 DB에 저장되나?</li>
+<li>영상별 광고비·DB 수·DB 단가를 매주 표로 받을 수 있나?</li>
+</ol>
+</div>
+
+<div class="sub">개념(광고 지면·목표·숫자 계산)은 <a href="basics.html">기초 정리 페이지</a>에 있습니다.<br>※ 모든 단계는 구글 애즈 고객센터 한국어 도움말 기준입니다. 문서에 없는 화면 위치는 쓰지 않았고, 구글 화면 개편에 따라 버튼 이름이 다를 수 있습니다.</div>
+</div></body></html>
